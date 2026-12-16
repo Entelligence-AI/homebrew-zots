@@ -1,9 +1,9 @@
 cask "zots" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.47"
-  sha256 arm:   "2a6a4faada5d3e1c2d8659275a4df4f5bf01325716fad88cc854fd3deb3b6719",
-         intel: "67f8a05872c7af738835b68828bcd1676ca7e4e5e7b5bcd1aaa17b20667a7c8b"
+  version "0.3.48"
+  sha256 arm:   "ed04b0253e84c3127600ac72982e2935c9e3a86832cfe7487926df65dcdf4486",
+         intel: "fe493e26667c1983247210d280906a2325c3aa08cb299e83317c4a13c3ca138a"
 
   url "https://github.com/Entelligence-AI/agentplay-companion-releases/releases/download/v#{version}/AgentPlay-Companion-#{version}-#{arch}.zip"
   name "Zots"

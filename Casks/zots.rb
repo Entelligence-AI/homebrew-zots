@@ -1,9 +1,9 @@
 cask "zots" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.38"
-  sha256 arm:   "03f2553a3c3e016bf719832701cf991c1c11eb6c8fd92b1620ac7ffad26ca3d2",
-         intel: "4011e00aabeb79778b1595f2385d706215e3daab7e36e83dd0cfc830e3f351bb"
+  version "0.3.48"
+  sha256 arm:   "ed04b0253e84c3127600ac72982e2935c9e3a86832cfe7487926df65dcdf4486",
+         intel: "fe493e26667c1983247210d280906a2325c3aa08cb299e83317c4a13c3ca138a"
 
   url "https://github.com/Entelligence-AI/agentplay-companion-releases/releases/download/v#{version}/AgentPlay-Companion-#{version}-#{arch}.zip"
   name "Zots"
@@ -16,7 +16,7 @@ cask "zots" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Zots.app"
 
